@@ -1,0 +1,113 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+}
+
+header {
+    background-color: #173b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #173b70;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.counts {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.present, .absent {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.present {
+    background-color: #d5f5df;
+    color: green;
+}
+
+.absent {
+    background-color: #ffdada;
+    color: red;
+}
+
+ul {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    background-color: #f1f4f9;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.present-btn {
+    background-color: green;
+}
+
+.absent-btn {
+    background-color: red;
+}
+
+.remove-btn {
+    background-color: gray;
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .input-box, .counts {
+        flex-direction: column;
+    }
+}

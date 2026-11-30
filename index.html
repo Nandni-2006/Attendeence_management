@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>KIET Group of Institutions</h1>
+        <p>Student Attendance Management System</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Manage Attendance</h2>
+
+        <div class="input-box">
+            <input type="text" id="studentName"
+            placeholder="Enter Student Name">
+
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="counts">
+
+            <div class="present">
+                <h3>Present Students</h3>
+                <h2 id="presentCount">0</h2>
+            </div>
+
+            <div class="absent">
+                <h3>Absent Students</h3>
+                <h2 id="absentCount">0</h2>
+            </div>
+
+        </div>
+
+        <h2>Student List</h2>
+
+        <ul id="studentList"> 
+             </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
